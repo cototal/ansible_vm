@@ -58,6 +58,10 @@
     - import_tasks: "./tasks/samba.yml"
       tags:
         - samba
+    - import_tasks: "./tasks/pyenv.yml"
+      tags:
+        - pyenv
+        - python
     - import_tasks: "./tasks/ruby.yml"
       tags:
         - ruby
